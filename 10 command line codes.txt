@@ -1,0 +1,25 @@
+1- cd > for change directory (cd Desktop)
+
+2- md > for create new directory (md namefile)
+
+3- rd > for remove an empty directory (rd namefile)
+
+4- del > for delet files (del namefile)
+
+5- echo > to print a text or creact a text file{
+
+	for print text (echo hello world)
+
+	for write and creat text file (echo hello world > file.txt)
+
+}
+
+6 - type > for show the contact of text file (type file.txt)
+
+7- ren > for rename the file name (ren namefile<old name> newfile <new name>)
+
+8- help > Provides information about available commands and their syntax (help)
+
+9- cls > clear the command line
+
+10- exit > close the command line
